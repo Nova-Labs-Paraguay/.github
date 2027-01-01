@@ -2,8 +2,8 @@
 
 # Nova Labs Paraguay
 
-**🇵🇾 Applied AI company from Asunción, Paraguay.**<br>
-We build AI that does real work, and we check that the work was actually done.
+**🇵🇾 Artificial intelligence company based in Asunción, Paraguay.**<br>
+We make Dovren, an AI team for each area of a company.
 
 [novalabs.com.py](https://www.novalabs.com.py) · [LinkedIn](https://www.linkedin.com/company/nova-labs-paraguay) · [contacto@novalabs.com.py](mailto:contacto@novalabs.com.py)
 
@@ -15,27 +15,27 @@ We build AI that does real work, and we check that the work was actually done.
 
 | | What it does | Status |
 |---|---|---|
-| **[Dovren](https://dovren.novalabs.com.py)** | Carries out digital tasks on a computer (apps, browser, files) under human supervision, with permissions and a visible activity log. | In development · access by request |
-| **[Tesven](https://tesven.novalabs.com.py)** | Checks, with evidence, whether work done by an AI agent actually produced the expected result. Failures and missing evidence are flagged, not counted as success. | v0.1.0 release candidate · synthetic data only |
+| **[Dovren](https://dovren.novalabs.com.py)** | An AI team for each area of a company. The teams hand work to each other, remember what came before and ask a person to approve what matters. | Available to companies by contacting Nova Labs · no public download |
+| **[Tesven](https://tesven.novalabs.com.py)** | The control in Dovren. Independently verifies whether AI work reached its expected outcome, checking it against criteria and evidence. | v0.1.0 release candidate · synthetic data only |
 | **[Apoyo Escolar Paraguay](https://www.novalabs.com.py/apoyo-escolar)** | Education platform with study resources, progress tracking and the Arandu IA tutor. AI supports teachers, it doesn't replace them. | In production |
 
-Dovren executes. Tesven verifies.
+Dovren works. Tesven checks. You decide.
 
 ### Open research
 
-- **[PY-AIEval](https://github.com/Nova-Labs-Paraguay/novalabs-py-aieval)**: open, reproducible harness for evaluating AI on tasks relevant to Paraguay. Deterministic scorers, provider-neutral runner, hashed manifests. v0.1 is in development and publishes no leaderboard.
+- **[PY-AIEval](https://github.com/Nova-Labs-Paraguay/novalabs-py-aieval)**: open, reproducible harness for evaluating AI on tasks relevant to Paraguay. Deterministic scorers, provider-neutral runner, hashed manifests. It has 30 development tasks and publishes no leaderboard.
 - **[Estándar Nova v0.1](https://www.novalabs.com.py/estandar-agentes-ia)**: eight controls to apply before giving an AI agent more autonomy.
 
 ### For organizations in Paraguay
 
-Process automation (Nova Flow), assistants that answer from your company's documents and cite their sources (Nova Mind), custom software (Nova Core), and a diagnostic to pick the first process worth improving (Nova Check).
+We start with one area, such as sales, warehouse, purchasing, accounts or delivery, and add the next one once it works. The free assessment points to the area that could go first, and AI teams are quoted before anything is built. We also build custom software, websites and assistants that answer from your company's documents.
 
 Recent work: the website and the Choice Hub learning platform for Choice Learning Center.
 
-[Solutions](https://www.novalabs.com.py/soluciones) · [Free diagnostic](https://www.novalabs.com.py/diagnostico) · [Contact](https://www.novalabs.com.py/contacto)
+[AI teams](https://www.novalabs.com.py/soluciones) · [Free assessment](https://www.novalabs.com.py/diagnostico) · [Contact](https://www.novalabs.com.py/contacto)
 
 ---
 
 <div align="center">
-<sub>🇵🇾 Hecho en Paraguay. Construimos IA que hace trabajo real, y la comprobamos.</sub>
+<sub>🇵🇾 Un equipo de IA para cada área de tu empresa. Hecho en Asunción, Paraguay.</sub>
 </div>
