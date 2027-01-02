@@ -23,7 +23,17 @@ Dovren works. Tesven checks. You decide.
 
 ### Open research
 
-- **[PY-AIEval](https://github.com/Nova-Labs-Paraguay/novalabs-py-aieval)**: open, reproducible harness for evaluating AI on tasks relevant to Paraguay. Deterministic scorers, provider-neutral runner, hashed manifests. It has 30 development tasks and publishes no leaderboard.
+**[Paraguay Evals](https://evals.novalabs.com.py/en)** measures AI models in the languages people speak here.
+
+- **108 models** compared on how many words fit in 1,000 tokens in Guaraní, Quechua, Aymara, Spanish and Portuguese.
+- **Eight open models** tested with questions about Paraguay. None of them reads Guaraní well: 29–33% correct, where random guessing gets 25%.
+- ChatGPT, Claude and Gemini are not measured yet. Nova Labs products are not measured there.
+
+[Results](https://evals.novalabs.com.py/en) · [What we found](https://www.novalabs.com.py/en/paraguay-evals) · [CSV](https://evals.novalabs.com.py/datos.csv) · [JSON](https://evals.novalabs.com.py/datos.json)
+
+Also open:
+
+- **[PY-AIEval](https://github.com/Nova-Labs-Paraguay/novalabs-py-aieval)**: the harness behind the Paraguay tests. Version 1 covers knowledge of Paraguay, everyday math in guaraníes and reading in Guaraní against Spanish, with a hidden test set. Anyone can run it on their own model.
 - **[Estándar Nova v0.1](https://www.novalabs.com.py/estandar-agentes-ia)**: eight controls to apply before giving an AI agent more autonomy.
 
 ### For organizations in Paraguay
